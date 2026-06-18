@@ -190,7 +190,7 @@ basepath=path.dirname(__file__)
 #trees=IOdefpath+'/INPUT/*.txt'
 #output=IOdefpath+'/OUTPUT/'
 
-def pcakde(trees=glob('INPUT/*.txt')[0] if glob('INPUT/*.txt') else None,bandwidth=0,output='OUTPUT/',maxGeoPhytter=25,start=1,TreesPerGeo: int =25,treeMult: int =1,includeLeaves=False):
+def pcakde(trees=glob('INPUT/*.txt')[0],bandwidth=0,output='OUTPUT/',maxGeoPhytter=25,start=1,TreesPerGeo: int =25,treeMult: int =1,includeLeaves=not):
     try: trees
     except:
         print('Could not find Tree file')
