@@ -1,0 +1,561 @@
+Including pendant edges.
+Number of iterations in convergence test = 25
+Fractional change to detect convergence = 0.0001000
+There are 30 different splits from 96 trees on 8 taxa.
+Data set contains 20 different topologies.
+Max edge length = 4.2440000, mean edge length = 0.2570521
+Selected trees 91 and 45 with score 33.18927086156808
+Diffusion parameters: number of steps = 10, sd = 0.1739006
+Convergence parameters: number of iterations = 25, fractional threshold = 0.0001000
+Initial condition:-
+perp sum squares = 33.1886898, para sum squares = 71.0479898, r-squ = 0.6816026
+((6:0.4590000,((((1:0.0460000,2:0.0440000):0.0250000,3:0.0710000):0.0370000,4:0.0840000):0.0770000,5:0.0340000):0.4120000):0.4060000,(7:0.0500000,8:3.3660000):0.4060000);
+((6:0.2400000,((((1:0.0350000,2:0.0330000):0.0170000,3:0.0880000):0.0300000,4:0.0780000):0.0280000,5:0.0980000):0.1040000):0.0270000,(7:0.1980000,8:0.5110000):0.0270000);
+11 trees projected onto end points of segment.
+Segment length = 2.9828669
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+perp sum squares = 28.7748765, para sum squares = 4.2541666, r-squ = 0.1288008
+((6:0.4223536,((((1:0.0446510,2:0.0356907):0.0249620,3:0.0847722):0.0373352,4:0.0818126):0.0854578,5:0.0978661):0.4430022):0.4514020,(7:0.3074429,8:0.8583687):0.4514020);
+((8:0.8075898,((((1:0.0446237,2:0.0355224):0.0254675,3:0.0850510):0.0328755,5:0.0991593):0.0270746,4:0.0817683):0.0305144):0.1526778,(7:0.3126560,6:0.4216116):0.1526778);
+1 trees projected onto end points of segment.
+Segment length = 1.2826098
+Change in score =  4.4138133
+Distance moved =  0.3838149
+Move was random data point
+
+perp sum squares = 22.2625107, para sum squares = 65.7987110, r-squ = 0.7471928
+((6:0.3959529,(((1:0.0488849,2:0.0438507):0.0894216,(5:0.1122202,4:0.1001661):0.0703811):0.0900223,3:0.0342948):0.9421671):0.2778012,(7:0.4812311,8:3.4257750):0.2778012);
+((8:0.8087765,((((1:0.0446256,2:0.0355262):0.0233568,3:0.0850280):0.0368716,5:0.0991652):0.0303656,4:0.0817766):0.0004270):0.1668849,(7:0.3127324,6:0.4215999):0.1668849);
+12 trees projected onto end points of segment.
+Segment length = 2.9307640
+Change in score =  6.5123658
+Distance moved =  2.6936737
+Move was random data point
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (random walk)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (NNI)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (random data point)
+
+No improvement in score for this move (pendant edge perturbation)
+
+No improvement in score for this move (pendant edge perturbation)
+
+Converged.
+
+perp sum squares = 27.5668483, para sum squares = 65.7987110, r-squ = 0.7047429
+((6:0.3959529,(((1:0.0488849,2:0.0438507):0.0894216,(5:0.1122202,4:0.1001661):0.0703811):0.0900223,3:0.0342948):0.9421671):0.2778012,(7:0.4812311,8:3.4257750):0.2778012);
+((8:0.8087765,((((1:0.0446256,2:0.0355262):0.0233568,3:0.0850280):0.0368716,5:0.0991652):0.0303656,4:0.0817766):0.0004270):0.1668849,(7:0.3127324,6:0.4215999):0.1668849);
+12 trees projected onto end points of segment.
+Segment length = 2.9307640
+
+Results ignoring pendant edges:-
+perp sum squares = 5.0724264, para sum squares = 3.1868731
+
+
+PCA scores: Column 1 = score, column 2 = perp distance
+
+2.0924699 0.2194718
+0.0013281 1.3945920
+2.8003752 0.5663390
+2.1202830 0.3306788
+2.7947509 0.4514316
+1.9534835 0.3839603
+0.7802279 0.4336224
+1.2281851 0.3246786
+2.7171329 0.5421986
+2.9294363 0.5800900
+0.8158167 0.7184099
+1.3898711 0.4295208
+2.5131078 0.2653378
+2.9224837 0.6252039
+2.5754921 0.4483000
+2.9294363 0.5926938
+1.5189309 0.2280822
+2.0405138 0.2475571
+0.7403440 0.6564343
+2.0448111 0.2992568
+2.0284423 0.3947823
+2.1293850 0.4825690
+0.9253511 0.4960650
+1.5167822 0.2653661
+2.2528279 0.4467230
+0.6471725 0.5154948
+0.1970851 0.9306997
+1.6445254 0.3526001
+2.2710315 0.4073849
+2.3125565 0.4129356
+2.3623634 0.6006146
+2.1146575 0.7329621
+2.5296701 0.4287611
+2.8263522 0.5897711
+2.2319676 0.3785239
+2.3329088 0.3684727
+1.4075681 0.3819203
+1.7658185 0.6322179
+2.9294363 0.6753719
+1.2359591 0.6049788
+2.7869771 0.3905175
+2.0400065 0.3896087
+2.5192401 0.4571440
+1.8897716 0.4982953
+2.9294363 0.5475747
+1.7615210 0.3344575
+2.2999777 0.7077773
+0.8495696 0.7709550
+2.4932623 0.2948581
+1.6263212 0.3367602
+2.4590032 0.2579044
+1.5955389 0.4081290
+2.0070811 0.3492517
+2.2172401 0.4849506
+1.7098784 0.3504828
+2.7695947 0.5088271
+2.7189681 0.5255783
+2.9294363 0.7016962
+1.5583093 0.2128028
+2.7730712 0.5116423
+2.0721169 0.2848321
+0.0273073 0.6728493
+2.1652840 0.2908276
+1.6094445 0.3069936
+0.0013281 1.0309647
+2.4225963 0.8568961
+2.7786964 0.3213102
+0.6862373 0.8534107
+1.0886826 0.5618649
+0.0013281 0.8838225
+2.0089164 0.2816826
+2.4732232 0.6567906
+2.9294363 0.5585567
+1.1371642 0.6450449
+2.7977203 0.4943234
+0.4011172 0.9349380
+0.8634767 0.4696005
+2.9294363 0.5596647
+2.3502923 0.3450441
+2.0365298 0.2545399
+1.3585805 0.2547292
+2.9294363 0.6319202
+0.8902761 0.3697102
+1.3711593 0.7631493
+2.7540469 0.3406172
+2.3497851 0.3306074
+1.0064509 0.7663418
+1.0163739 0.3693717
+2.4884576 0.4917003
+2.7219374 0.5114165
+0.1850133 0.7469398
+0.6883862 0.4606799
+1.2870919 0.3587935
+2.9294363 0.5238805
+1.8637931 0.2869312
+2.1939183 0.1605093
+INPUT/newTrees.txt
+------------------------------------------------------------It has converged
+perp sum squares = 5.0724264
+para sum squares = 3.1868731
+

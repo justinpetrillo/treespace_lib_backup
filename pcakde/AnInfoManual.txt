@@ -1,0 +1,18 @@
+
+PCA KDE Arguments:
+	bandwidth: Default 0 - Bandwidth of the Kernel Density Estimator
+	output: Default OUTPUT - output directory
+	start: Default 1 - process step to start on
+	maxGeoPhytter: Default 25 - the maximum iterations (i.e. depth) of geophytter
+	TreesPerGeo: Default 25 - the number of trees sampled in a the geodesic calculation
+	includeLeaves: Default False - When True runs without leaves included in calculations
+	trees: Default searches INPUT directory - specifies tree file to analyze
+	treeMult: Default 1 - the multiplicity of the input trees
+	
+Overview Of Steps:
+	Step 1: Find Principal Component
+	Step 2: Find and Use Splits
+	Step 3: Find second Principal Component
+	Step 4: Sample along Geodesics
+	Step 5: Find Distance Matrix
+	Step 6: Plot Points (Requires RGL LIBRARY FOR R)

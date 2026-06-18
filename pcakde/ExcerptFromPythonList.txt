@@ -1,0 +1,23 @@
+Currently In: BashMaking/DOIT.py
+Imports: os.path,os.chdir,os.makedirs,glob.glob,sys.argv,subprocess.call
+Dependencies: runGeo.py, useCuts.py, CombnDist.py, KernelDensityEstimator.r, MDS.r, (Anything those need to run like PCA.jar, gtp.jar, analysis,jar, GeoPhytter.jar, parallelcolt.jar)
+Contains: getArguments, findTag, tryFloat, findPC1, findAndUseSplits, sortFiles, findPC2s, makeTreesOnGeos, findDistAndTop, plot, main
+	getArguments(argv): any arguments passed from command line will be read/filtered through here. This returns trees, bandwidth, output, maxGeoPhytter, start, and treesPerGeo 
+	findTag(tag,lis): finds tag in list and removes it and the following item from list. Returns the following item. 
+	findFloatTag(tag,lis): tries to make it a float. If not returns 0 (aka False. But literally 0)
+	findPC1(trees,output,maxGeoPhytter): returns realGeo, projections. Finds a geodesic and truncates using projections.
+	findAndUseSplits(output,bandwidth,projections,trees): Uses KDE to cut the projections in good chunks. Then groups the trees in that chunky way. treeBase is the way to identify the created trees
+	findPC2s(output, maxGeoPhytter): uses GeoPhytter on the new trees created
+	makeTreesOnGeos(output,realGeo,treesPerGeo): returns geoTree, geoTrees2, treeBaseS. x trees evenly sampled trees in all the important geodesicTrees
+	findDistAndTop(output, geoTree, geoTrees2, trees, treeBaseS,treesPerGeo): returns distances, allTopologies, bins. Creates things needed to graph the trees on a plot.
+	plot(output,distances,allTopologies,bins,treesPerGeo): calls MDS.r
+	main(argv): calls everything in order. Not much to it.
+Notes on Arguments:
+	-t Defines which tree file to use. If not specified it will search the INPUT folder. 
+	-b Defines bandwidth to use. 0 means find a good number by self. negative numbers split evenly with that number. positive numbers are just hte bandwidth
+	-o Specifies the output folder
+	-m Defines how many iterations GeoPhytter should take before ending.
+	-s Start at that step (findPC1, findAndUseSplits, FindPC2s, MakeTreesOnGeodesics, FindDistancesAndTopologies, Plot). If you give a negative number it will only do that step (abs value)
+	-p Defines how many trees to sample from the geodesics
+Purpose: We have developed a method of analysing data. We find the Principal component of all the data. Then we chunk the data together and find the principal components of that. I used to do every single one of the steps included in this program manually. Soon I got too lazy to even look at it again so I made a bash script to do it for me. It was pretty good but once I found out how to run .r files from python and this evolved from the DOIT.sh you might see in previous states.
+	
